@@ -45,3 +45,26 @@ a:focus,
 a:active {
     color: #2878B9;
 }
+
+.site-header,
+.main-navigation,
+.mobile-header-navigation,
+.main-navigation ul ul {
+    background-color: #17365D;
+}
+
+.site-header a,
+.site-header a:visited,
+.site-header a:hover,
+.site-header a:focus,
+.site-header a:active,
+.main-navigation .main-nav ul li a,
+.main-navigation .main-nav ul li a:visited,
+.main-navigation .main-nav ul li a:hover,
+.main-navigation .main-nav ul li a:focus,
+.main-navigation .main-nav ul li a:active,
+.main-navigation .main-nav ul li:hover > a,
+.main-navigation .main-nav ul li:focus-within > a,
+.main-navigation .main-nav ul li[class*="current-menu-"] > a {
+    color: #FFFFFF;
+}
