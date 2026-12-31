@@ -57,6 +57,27 @@ a:active {
     color: #FFFFFF;
 }
 
+.site-footer,
+.footer-widgets,
+.site-info {
+    background-color: #17365D;
+}
+
+.site-footer,
+.site-footer h1,
+.site-footer h2,
+.site-footer h3,
+.site-footer h4,
+.site-footer h5,
+.site-footer h6,
+.site-footer a,
+.site-footer a:visited,
+.site-footer a:hover,
+.site-footer a:focus,
+.site-footer a:active {
+    color: #FFFFFF;
+}
+
 .site-header a,
 .site-header a:visited,
 .site-header a:hover,
