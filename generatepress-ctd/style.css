@@ -37,3 +37,11 @@ h5,
 h6 {
     color: #17365D;
 }
+
+a,
+a:visited,
+a:hover,
+a:focus,
+a:active {
+    color: #2878B9;
+}
