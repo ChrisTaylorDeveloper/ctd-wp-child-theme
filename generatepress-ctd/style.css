@@ -53,6 +53,10 @@ a:active {
     background-color: #17365D;
 }
 
+.site-description {
+    color: #FFFFFF;
+}
+
 .site-header a,
 .site-header a:visited,
 .site-header a:hover,
