@@ -72,3 +72,13 @@ a:active {
 .main-navigation .main-nav ul li[class*="current-menu-"] > a {
     color: #FFFFFF;
 }
+
+.main-navigation .main-nav ul li.current-menu-item > a,
+.main-navigation .main-nav ul li.current_page_item > a,
+.main-navigation .main-nav ul li.current-menu-ancestor > a,
+.main-navigation .main-nav ul li.current-menu-item > a:hover,
+.main-navigation .main-nav ul li.current_page_item > a:hover,
+.main-navigation .main-nav ul li.current-menu-ancestor > a:hover {
+    background-color: #FFFFFF;
+    color: #17365D;
+}
